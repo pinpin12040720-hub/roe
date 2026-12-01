@@ -7,9 +7,9 @@
   let chars, skills, strings, skillById = {};
   try {
     [chars, skills, strings] = await Promise.all([
-      fetch('../data/characters.json?v=2').then(r=>r.json()),
-      fetch('../data/skills.json?v=2').then(r=>r.json()),
-      fetch('../data/strings.json?v=2').then(r=>r.json()),
+      fetch('../data/characters.json?v=3').then(r=>r.json()),
+      fetch('../data/skills.json?v=3').then(r=>r.json()),
+      fetch('../data/strings.json?v=3').then(r=>r.json()),
     ]);
   } catch(e){ $('char-list').innerHTML = '<div class="muted">資料載入失敗：'+e+'</div>'; return; }
   skills.forEach(s => skillById[s.id] = s);

@@ -95,17 +95,17 @@ const SPINE_DATA = {
 };
 const RARITY_CLASS = { 1: 'r', 2: 'sr', 3: 'ssr', 4: 'ssr-plus' };
 const ELEMENT_ID = { Fire: 1, Water: 2, Wind: 3, Light: 4, Dark: 5 };
-const BANNER_TYPE_LABELS = { pickup: 'Pick Up', limited: 'Limited', special: 'Special', seasonal: 'Seasonal', event: 'Event', raid: 'Raid', trial: 'Trial' };
+const BANNER_TYPE_LABELS = { pickup: 'Pick Up', limited: 'Limited', special: 'Special', seasonal: 'Seasonal', event: 'Event', raid: 'Raid', trial: 'Trial', shop: 'Shop' };
 
 // ─── Data Loading ───────────────────────────────────────────────────
 
 async function loadData() {
   const [charsData, stringsData, skillsData, buffsData, zhData] = await Promise.all([
-    fetch('../data/characters.json?v=2').then(r => r.json()),
-    fetch('../data/strings.json?v=2').then(r => r.json()),
-    fetch('../data/skills.json?v=2').then(r => r.json()),
-    fetch('../data/skill_buffs.json?v=2').then(r => r.json()),
-    fetch('../data/strings_zh.json').then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('../data/characters.json?v=3').then(r => r.json()),
+    fetch('../data/strings.json?v=3').then(r => r.json()),
+    fetch('../data/skills.json?v=3').then(r => r.json()),
+    fetch('../data/skill_buffs.json?v=3').then(r => r.json()),
+    fetch('../data/strings_zh.json?v=3').then(r => r.ok ? r.json() : {}).catch(() => ({})),
   ]);
 
   characters = charsData;
@@ -875,6 +875,9 @@ function formatSkillDesc(skill) {
     var val = (mn !== mx && mx > 0) ? mn + '/' + mid + '/' + mx : mx;
     desc = desc.replace(new RegExp('\\{' + (i + 1) + '\\}', 'g'), val);
   }
+  // 官方繁中：句尾「<{6}回合>」「<冷卻時間：{6}回合>」都是冷卻回合（= triggerValue）
+  desc = desc.replace(/<\s*(?:冷卻時間\s*[:：]\s*)?\{6\}\s*回合\s*>/g, '<冷卻 ' + skill.triggerValue + ' 回合>');
+  desc = desc.replace(/\{6\}(\s*%)/g, skill.triggerValue + '$1');
   // {6} is context-dependent: "{6}%" = trigger chance (triggerValue), "{6} turn" = buff duration (castValue)
   var buffDuration = (skill.buffIds[0] && buffMap[skill.buffIds[0]]) ? buffMap[skill.buffIds[0]].castValue : skill.triggerValue;
   desc = desc.replace(/\{6\}(%)/g, skill.triggerValue + '$1');
@@ -1345,7 +1348,8 @@ loadData();
 // ─── 中/EN 雙語切換（後加） ──────────────────────────────────────────
 var ED_CH = {
   "All":"全部","Fire":"火","Water":"水","Wind":"風","Light":"光","Dark":"暗",
-  "Fighter":"鬥士","Defender":"防禦","Supporter":"輔助","Assassin":"刺客","Healer":"治療",
+  "Fighter":"戰士","Defender":"坦克","Supporter":"輔助","Assassin":"刺客","Healer":"治療",
+  "Pick Up":"常駐 UP","Limited":"限定","Special":"特殊","Seasonal":"季節限定","Event":"活動","Raid":"討伐","Trial":"試煉","Shop":"商店",
   "Buff Tags":"增益標籤","Debuff Tags":"減益標籤","Sort":"排序",
   "Name":"名稱","Element":"元素","Class":"職業","Rarity":"稀有度","ID":"編號",
   "No characters match your filters.":"沒有符合條件的角色。"

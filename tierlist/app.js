@@ -36,8 +36,8 @@ let wasDragging = false;
 
 async function loadData() {
   const [charsData, stringsData] = await Promise.all([
-    fetch('../data/characters.json?v=2').then(r => r.json()),
-    fetch('../data/strings.json?v=2').then(r => r.json()),
+    fetch('../data/characters.json?v=3').then(r => r.json()),
+    fetch('../data/strings.json?v=3').then(r => r.json()),
   ]);
 
   characters = charsData;

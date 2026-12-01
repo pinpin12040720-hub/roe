@@ -147,7 +147,7 @@
     "id": 7,
     "nameIndex": 880007,
     "descIndex": 890007,
-    "type": "BlockDebuff",
+    "type": "BlockResurrection",
     "typeId": 7,
     "accumulate": 0,
     "castType": "Turn",
@@ -195,7 +195,7 @@
     "id": 9,
     "nameIndex": 880009,
     "descIndex": 890009,
-    "type": "BlockResurrection",
+    "type": "BlockHeal",
     "typeId": 9,
     "accumulate": 0,
     "castType": "Passive",
@@ -219,7 +219,7 @@
     "id": 10,
     "nameIndex": 880010,
     "descIndex": 890010,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -418,14 +418,14 @@
     "castValue": 2,
     "valueMins": [
       20.0,
-      0.0,
+      3.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
       40.0,
-      0.0,
+      5.0,
       0.0,
       0.0,
       0.0
@@ -442,14 +442,14 @@
     "castValue": 2,
     "valueMins": [
       20.0,
-      0.0,
+      3.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
       40.0,
-      0.0,
+      5.0,
       0.0,
       0.0,
       0.0
@@ -466,14 +466,14 @@
     "castValue": 2,
     "valueMins": [
       20.0,
-      0.0,
+      3.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
       40.0,
-      0.0,
+      5.0,
       0.0,
       0.0,
       0.0
@@ -490,14 +490,14 @@
     "castValue": 2,
     "valueMins": [
       20.0,
-      0.0,
+      3.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
       40.0,
-      0.0,
+      5.0,
       0.0,
       0.0,
       0.0
@@ -514,14 +514,14 @@
     "castValue": 2,
     "valueMins": [
       20.0,
-      0.0,
+      3.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
       40.0,
-      0.0,
+      5.0,
       0.0,
       0.0,
       0.0
@@ -603,7 +603,7 @@
     "id": 116,
     "nameIndex": 880116,
     "descIndex": 890116,
-    "type": "116",
+    "type": "RemoveOwnBuffShield",
     "typeId": 116,
     "accumulate": 0,
     "castType": "Passive",
@@ -627,7 +627,7 @@
     "id": 117,
     "nameIndex": 880117,
     "descIndex": 890117,
-    "type": "117",
+    "type": "DebuffShield",
     "typeId": 117,
     "accumulate": 0,
     "castType": "Turn",
@@ -669,6 +669,198 @@
       3.0,
       4.0,
       5.0
+    ]
+  },
+  {
+    "id": 119,
+    "nameIndex": 880119,
+    "descIndex": 890119,
+    "type": "StackCountBuff",
+    "typeId": 119,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      1.0,
+      2.0,
+      10.0,
+      0.0,
+      10.0
+    ],
+    "valueMaxs": [
+      1.0,
+      2.0,
+      10.0,
+      0.0,
+      20.0
+    ]
+  },
+  {
+    "id": 120,
+    "nameIndex": 880120,
+    "descIndex": 890120,
+    "type": "StackCountDebuff",
+    "typeId": 120,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      1.0,
+      2.0,
+      10.0,
+      0.0,
+      10.0
+    ],
+    "valueMaxs": [
+      1.0,
+      2.0,
+      10.0,
+      0.0,
+      20.0
+    ]
+  },
+  {
+    "id": 121,
+    "nameIndex": 880121,
+    "descIndex": 890121,
+    "type": "Spotlight",
+    "typeId": 121,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 122,
+    "nameIndex": 880122,
+    "descIndex": 890122,
+    "type": "Immortality",
+    "typeId": 122,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 123,
+    "nameIndex": 880123,
+    "descIndex": 890123,
+    "type": "Revenge",
+    "typeId": 123,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 124,
+    "nameIndex": 880124,
+    "descIndex": 890124,
+    "type": "Reflection",
+    "typeId": 124,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 125,
+    "nameIndex": 880125,
+    "descIndex": 890125,
+    "type": "Silence",
+    "typeId": 125,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 126,
+    "nameIndex": 880126,
+    "descIndex": 890126,
+    "type": "OverBleed",
+    "typeId": 126,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      30.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
     ]
   },
   {
@@ -1089,14 +1281,14 @@
     "castType": "Turn",
     "castValue": 5,
     "valueMins": [
-      15.0,
+      20.0,
       0.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
-      25.0,
+      40.0,
       0.0,
       0.0,
       0.0,
@@ -1299,7 +1491,7 @@
     "id": 1027,
     "nameIndex": 881027,
     "descIndex": 891027,
-    "type": "BlockResurrection",
+    "type": "BlockHeal",
     "typeId": 9,
     "accumulate": 0,
     "castType": "Turn",
@@ -1323,7 +1515,7 @@
     "id": 1028,
     "nameIndex": 881028,
     "descIndex": 891028,
-    "type": "BlockDebuff",
+    "type": "BlockResurrection",
     "typeId": 7,
     "accumulate": 0,
     "castType": "Turn",
@@ -1635,7 +1827,7 @@
     "id": 1041,
     "nameIndex": 881041,
     "descIndex": 891041,
-    "type": "BlockDebuff",
+    "type": "BlockResurrection",
     "typeId": 7,
     "accumulate": 0,
     "castType": "Turn",
@@ -2187,7 +2379,7 @@
     "id": 1064,
     "nameIndex": 881064,
     "descIndex": 891064,
-    "type": "BlockDebuff",
+    "type": "BlockResurrection",
     "typeId": 7,
     "accumulate": 0,
     "castType": "Turn",
@@ -2259,7 +2451,7 @@
     "id": 1067,
     "nameIndex": 881067,
     "descIndex": 891067,
-    "type": "BlockResurrection",
+    "type": "BlockHeal",
     "typeId": 9,
     "accumulate": 0,
     "castType": "Turn",
@@ -2547,7 +2739,7 @@
     "id": 1079,
     "nameIndex": 881079,
     "descIndex": 891079,
-    "type": "BlockResurrection",
+    "type": "BlockHeal",
     "typeId": 9,
     "accumulate": 0,
     "castType": "Turn",
@@ -3651,7 +3843,7 @@
     "id": 1125,
     "nameIndex": 881125,
     "descIndex": 891125,
-    "type": "117",
+    "type": "DebuffShield",
     "typeId": 117,
     "accumulate": 0,
     "castType": "Turn",
@@ -3873,14 +4065,14 @@
     "castType": "Turn",
     "castValue": 3,
     "valueMins": [
-      30.0,
+      50.0,
       0.0,
       0.0,
       0.0,
       0.0
     ],
     "valueMaxs": [
-      60.0,
+      100.0,
       0.0,
       0.0,
       0.0,
@@ -3936,10 +4128,922 @@
     ]
   },
   {
+    "id": 1137,
+    "nameIndex": 881137,
+    "descIndex": 891137,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 3,
+    "castType": "Turn",
+    "castValue": 4,
+    "valueMins": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1138,
+    "nameIndex": 881138,
+    "descIndex": 891138,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      20.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      30.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1139,
+    "nameIndex": 881139,
+    "descIndex": 891139,
+    "type": "DecreaseStat1",
+    "typeId": 3,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      15.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      25.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1140,
+    "nameIndex": 881140,
+    "descIndex": 891140,
+    "type": "Burn",
+    "typeId": 101,
+    "accumulate": 3,
+    "castType": "Turn",
+    "castValue": 5,
+    "valueMins": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1141,
+    "nameIndex": 881141,
+    "descIndex": 891141,
+    "type": "Burn",
+    "typeId": 101,
+    "accumulate": 2,
+    "castType": "Turn",
+    "castValue": 5,
+    "valueMins": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1142,
+    "nameIndex": 881142,
+    "descIndex": 891142,
+    "type": "StackCountDebuff",
+    "typeId": 120,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      101.0,
+      1.0,
+      2.0,
+      1.0,
+      10.0
+    ],
+    "valueMaxs": [
+      101.0,
+      1.0,
+      2.0,
+      1.0,
+      20.0
+    ]
+  },
+  {
+    "id": 1143,
+    "nameIndex": 881143,
+    "descIndex": 891143,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      6.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      12.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1144,
+    "nameIndex": 881144,
+    "descIndex": 891144,
+    "type": "Burn",
+    "typeId": 101,
+    "accumulate": 2,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1145,
+    "nameIndex": 881145,
+    "descIndex": 891145,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      6.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1146,
+    "nameIndex": 881146,
+    "descIndex": 891146,
+    "type": "Burn",
+    "typeId": 101,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 10,
+    "valueMins": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1147,
+    "nameIndex": 881147,
+    "descIndex": 891147,
+    "type": "Bleed",
+    "typeId": 103,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1148,
+    "nameIndex": 881148,
+    "descIndex": 891148,
+    "type": "IncreaseStat2",
+    "typeId": 2,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      0.0,
+      30.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      50.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1149,
+    "nameIndex": 881149,
+    "descIndex": 891149,
+    "type": "DecreaseStat1",
+    "typeId": 3,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      9.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1150,
+    "nameIndex": 881150,
+    "descIndex": 891150,
+    "type": "Stun",
+    "typeId": 104,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 1,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1151,
+    "nameIndex": 881151,
+    "descIndex": 891151,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1152,
+    "nameIndex": 881152,
+    "descIndex": 891152,
+    "type": "Charm",
+    "typeId": 107,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 0,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1153,
+    "nameIndex": 881153,
+    "descIndex": 891153,
+    "type": "AttributeCurseWater",
+    "typeId": 109,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      15.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      25.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1154,
+    "nameIndex": 881154,
+    "descIndex": 891154,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 3,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1155,
+    "nameIndex": 881155,
+    "descIndex": 891155,
+    "type": "DebuffShield",
+    "typeId": 117,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "valueMaxs": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ]
+  },
+  {
+    "id": 1156,
+    "nameIndex": 881156,
+    "descIndex": 891156,
+    "type": "DecreaseStat2",
+    "typeId": 4,
+    "accumulate": 3,
+    "castType": "Turn",
+    "castValue": 1,
+    "valueMins": [
+      0.0,
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1157,
+    "nameIndex": 881157,
+    "descIndex": 891157,
+    "type": "DecreaseStat2",
+    "typeId": 4,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1158,
+    "nameIndex": 881158,
+    "descIndex": 891158,
+    "type": "DecreaseStat1",
+    "typeId": 3,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 0,
+    "valueMins": [
+      0.0,
+      5.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1159,
+    "nameIndex": 881159,
+    "descIndex": 891159,
+    "type": "IncreaseStat2",
+    "typeId": 2,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      10.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      20.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1160,
+    "nameIndex": 881160,
+    "descIndex": 891160,
+    "type": "AttributeCurseWind",
+    "typeId": 110,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1161,
+    "nameIndex": 881161,
+    "descIndex": 891161,
+    "type": "DecreaseStat2",
+    "typeId": 4,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      10.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      20.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1162,
+    "nameIndex": 881162,
+    "descIndex": 891162,
+    "type": "Shield",
+    "typeId": 6,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      100.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1163,
+    "nameIndex": 881163,
+    "descIndex": 891163,
+    "type": "DotHeal",
+    "typeId": 5,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 10,
+    "valueMins": [
+      30.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1164,
+    "nameIndex": 881164,
+    "descIndex": 891164,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      15.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1165,
+    "nameIndex": 881165,
+    "descIndex": 891165,
+    "type": "Burn",
+    "typeId": 101,
+    "accumulate": 3,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1166,
+    "nameIndex": 881166,
+    "descIndex": 891166,
+    "type": "Immortality",
+    "typeId": 122,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1167,
+    "nameIndex": 881167,
+    "descIndex": 891167,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 1,
+    "valueMins": [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1168,
+    "nameIndex": 881168,
+    "descIndex": 891168,
+    "type": "Stun",
+    "typeId": 104,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 1,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1169,
+    "nameIndex": 881169,
+    "descIndex": 891169,
+    "type": "IncreaseStat2",
+    "typeId": 2,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      10.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      20.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1170,
+    "nameIndex": 881170,
+    "descIndex": 891170,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      15.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1171,
+    "nameIndex": 881171,
+    "descIndex": 891171,
+    "type": "DecreaseStat1",
+    "typeId": 3,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      0.0,
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      25.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1172,
+    "nameIndex": 881172,
+    "descIndex": 891172,
+    "type": "DecreaseStat2",
+    "typeId": 4,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 3,
+    "valueMins": [
+      15.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      30.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1173,
+    "nameIndex": 881173,
+    "descIndex": 891173,
+    "type": "IncreaseStat1",
+    "typeId": 1,
+    "accumulate": 0,
+    "castType": "Passive",
+    "castValue": 0,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      20.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      40.0,
+      0.0
+    ]
+  },
+  {
+    "id": 1174,
+    "nameIndex": 881174,
+    "descIndex": 891174,
+    "type": "Silence",
+    "typeId": 125,
+    "accumulate": 0,
+    "castType": "Turn",
+    "castValue": 2,
+    "valueMins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valueMaxs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
     "id": 2001,
     "nameIndex": 882001,
     "descIndex": 892001,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -3963,7 +5067,7 @@
     "id": 2002,
     "nameIndex": 882002,
     "descIndex": 892002,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -3987,7 +5091,7 @@
     "id": 2003,
     "nameIndex": 882003,
     "descIndex": 892003,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4011,7 +5115,7 @@
     "id": 2004,
     "nameIndex": 882004,
     "descIndex": 892004,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4035,7 +5139,7 @@
     "id": 2005,
     "nameIndex": 882005,
     "descIndex": 892005,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4059,7 +5163,7 @@
     "id": 2006,
     "nameIndex": 882006,
     "descIndex": 892006,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4083,7 +5187,7 @@
     "id": 2007,
     "nameIndex": 882007,
     "descIndex": 892007,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4107,7 +5211,7 @@
     "id": 2008,
     "nameIndex": 882008,
     "descIndex": 892008,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4131,7 +5235,7 @@
     "id": 2009,
     "nameIndex": 882009,
     "descIndex": 892009,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4155,7 +5259,7 @@
     "id": 2010,
     "nameIndex": 882010,
     "descIndex": 892010,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4179,7 +5283,7 @@
     "id": 2011,
     "nameIndex": 882011,
     "descIndex": 892011,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4203,7 +5307,7 @@
     "id": 2012,
     "nameIndex": 882012,
     "descIndex": 892012,
-    "type": "BlockHeal",
+    "type": "BlockDebuff",
     "typeId": 10,
     "accumulate": 0,
     "castType": "Passive",
@@ -4587,7 +5691,7 @@
     "id": 2116,
     "nameIndex": 882116,
     "descIndex": 892116,
-    "type": "BlockResurrection",
+    "type": "BlockHeal",
     "typeId": 9,
     "accumulate": 0,
     "castType": "Turn",
@@ -4635,7 +5739,7 @@
     "id": 2118,
     "nameIndex": 882118,
     "descIndex": 892118,
-    "type": "BlockDebuff",
+    "type": "BlockResurrection",
     "typeId": 7,
     "accumulate": 0,
     "castType": "Turn",
